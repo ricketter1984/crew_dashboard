@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crew Dashboard</title>
+    
+    <!-- Syncfusion Essential JS 2 Styles -->
+    <link href="https://cdn.syncfusion.com/ej2/24.2.9/material.css" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <h1>🧠 Crew Dashboard</h1>
+            <div class="header-actions">
+                <button id="runClaudeBtn" class="action-btn primary">Run Claude Refactor</button>
+                <button id="generateReportBtn" class="action-btn secondary">Generate Client Report</button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="dashboard-content">
+            <!-- Data Grid Section -->
+            <section class="dashboard-section">
+                <h2>AI Crew Status</h2>
+                <div id="crewGrid"></div>
+            </section>
+
+            <!-- Chart Section -->
+            <section class="dashboard-section">
+                <h2>Daily P&L Performance</h2>
+                <div id="pnlChart"></div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Syncfusion Essential JS 2 Scripts -->
+    <script src="https://cdn.syncfusion.com/ej2/24.2.9/dist/ej2.min.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script src="main.js"></script>
+</body>
+</html> 
